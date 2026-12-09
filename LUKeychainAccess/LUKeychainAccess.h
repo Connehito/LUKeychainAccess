@@ -1,3 +1,5 @@
+#import <Foundation/Foundation.h>
+
 #import "LUKeychainErrorHandler.h"
 
 extern NSString *LUKeychainAccessErrorDomain;

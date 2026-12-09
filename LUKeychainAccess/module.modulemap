@@ -1,0 +1,6 @@
+module LUKeychainAccess {
+    header "LUKeychainAccess.h"
+    header "LUKeychainErrorHandler.h"
+    header "LUKeychainServices.h"
+    export *
+}
